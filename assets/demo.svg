@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 478" role="img" aria-label="Terminal output of the demo" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect x="0.5" y="0.5" width="759" height="477" rx="12" fill="#12211d" stroke="#3a544c"/>
+<circle cx="24" cy="22" r="6" fill="#d9643a"/><circle cx="44" cy="22" r="6" fill="#e9b44c"/><circle cx="64" cy="22" r="6" fill="#4f8f7f"/>
+<path d="M1 43.5H759" stroke="#3a544c"/>
+<text x="24" y="74" fill="#8fc7b5" xml:space="preserve">$ python3 main.py</text>
+<text x="24" y="96" fill="#e9b44c" xml:space="preserve">--- 1. Borrowing ---</text>
+<text x="24" y="118" fill="#e8eee9" xml:space="preserve">Alice borrowed: Book: Python 101 by A. Rao (ID 1)</text>
+<text x="24" y="140" fill="#f0916c" xml:space="preserve">Could not borrow: 'Python 101' is already borrowed.</text>
+<text x="24" y="184" fill="#e9b44c" xml:space="preserve">--- 2. Limits and returns ---</text>
+<text x="24" y="206" fill="#e8eee9" xml:space="preserve">Bob borrowed: Magazine: Tech Monthly, issue 45 (ID 2)</text>
+<text x="24" y="228" fill="#f0916c" xml:space="preserve">Could not borrow: Bob has reached the borrow limit of 1.</text>
+<text x="24" y="250" fill="#e8eee9" xml:space="preserve">Alice has: ['Python 101']</text>
+<text x="24" y="272" fill="#e8eee9" xml:space="preserve">Bob has: ['Tech Monthly']</text>
+<text x="24" y="294" fill="#e8eee9" xml:space="preserve">Alice returned Python 101, late fee: Rs 6</text>
+<text x="24" y="316" fill="#f0916c" xml:space="preserve">Could not return: Alice has not borrowed 'Planet Earth'.</text>
+<text x="24" y="338" fill="#e8eee9" xml:space="preserve">Alice has: []</text>
+<text x="24" y="382" fill="#e9b44c" xml:space="preserve">--- 3. Late fees ---</text>
+<text x="24" y="404" fill="#e8eee9" xml:space="preserve">Book: Python 101 by A. Rao (ID 1) -&gt; late fee for 3 days: Rs 6</text>
+<text x="24" y="426" fill="#e8eee9" xml:space="preserve">Magazine: Tech Monthly, issue 45 (ID 2) -&gt; late fee for 3 days: Rs 3</text>
+<text x="24" y="448" fill="#e8eee9" xml:space="preserve">DVD: Planet Earth, 90 min (ID 3) -&gt; late fee for 3 days: Rs 15</text>
+</svg>

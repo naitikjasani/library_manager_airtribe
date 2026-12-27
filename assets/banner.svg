@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Campus Library Manager: books, magazines and a DVD on a shelf" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1200" height="320" rx="20" fill="#17332d"/>
+<text x="64" y="142" font-size="50" font-weight="700" fill="#fbf4e4">Campus Library</text>
+<text x="64" y="200" font-size="50" font-weight="700" fill="#fbf4e4">Manager</text>
+<text x="64" y="246" font-size="21" fill="#b9cec4">Borrow, return and late fees in plain Python</text>
+<rect x="616" y="90" width="38" height="168" rx="3" fill="#d9643a"/>
+<rect x="616" y="108" width="38" height="5" fill="#fbe3d3"/><rect x="616" y="232" width="38" height="5" fill="#fbe3d3"/>
+<rect x="658" y="116" width="30" height="142" rx="3" fill="#e9b44c"/>
+<rect x="658" y="134" width="30" height="5" fill="#7a5410"/><rect x="658" y="232" width="30" height="5" fill="#7a5410"/>
+<rect x="692" y="72" width="46" height="186" rx="3" fill="#4f8f7f"/>
+<rect x="692" y="90" width="46" height="5" fill="#dcefe8"/><rect x="692" y="232" width="46" height="5" fill="#dcefe8"/>
+<rect x="742" y="102" width="34" height="156" rx="3" fill="#efe3c8"/>
+<rect x="742" y="120" width="34" height="5" fill="#a98b52"/><rect x="742" y="232" width="34" height="5" fill="#a98b52"/>
+<rect x="780" y="82" width="40" height="176" rx="3" fill="#8c3f4d"/>
+<rect x="780" y="100" width="40" height="5" fill="#f3d5da"/><rect x="780" y="232" width="40" height="5" fill="#f3d5da"/>
+<rect x="824" y="124" width="28" height="134" rx="3" fill="#5f86b3"/>
+<rect x="824" y="142" width="28" height="5" fill="#dbe7f4"/><rect x="824" y="232" width="28" height="5" fill="#dbe7f4"/>
+<rect x="882" y="108" width="112" height="150" rx="3" fill="#fbf4e4"/><rect x="894" y="120" width="88" height="20" fill="#d9643a"/><circle cx="938" cy="182" r="28" fill="#e9b44c"/><rect x="894" y="224" width="88" height="5" fill="#17332d"/><rect x="894" y="236" width="56" height="5" fill="#17332d"/>
+<circle cx="1082" cy="196" r="62" fill="#c9d6e3"/><circle cx="1082" cy="196" r="46" fill="none" stroke="#9fb3c8" stroke-width="2"/><circle cx="1082" cy="196" r="32" fill="none" stroke="#9fb3c8" stroke-width="2"/><circle cx="1082" cy="196" r="20" fill="#f4f7fa"/><circle cx="1082" cy="196" r="8" fill="#17332d"/>
+<rect x="592" y="258" width="564" height="12" rx="3" fill="#b98a55"/>
+</svg>
